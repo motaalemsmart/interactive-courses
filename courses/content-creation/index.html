@@ -74,4 +74,5 @@ function copyPlan(){const t=document.getElementById("finalOutput").textContent;i
 document.getElementById("resetProgress").addEventListener("click",()=>{if(confirm("هل تريد إعادة ضبط تقدم الدورة؟")){state={done:[],scores:{},current:0,project:{}};save();renderList();openLesson(0)}});
 renderList();openLesson(Math.min(state.current,5));
 </script>
+<script src="https://motaalemsmart.github.io/smart-learner-tools/shared/header.js?v=fc975536" defer></script>
 </body></html>
